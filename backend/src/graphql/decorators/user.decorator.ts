@@ -16,8 +16,11 @@ export const GqlUser = () => {
         })
 
         if (!user) throw new Error("Usuário não encontrado")
+
+        return user
       } catch (error) {
         console.error("Erro ao instaciar gqlUser:", error)
+        throw new Error("Usuário não autenticado", { cause: error })
       }
     },
   )

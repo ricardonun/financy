@@ -26,7 +26,7 @@ export const buildContext = async ({
     } catch (error) {
       console.error("Erro ao verificar token JWT:", error)
     }
-
-    return { user, token, req, res }
   }
+
+  return { user, token, req, res }
 }
